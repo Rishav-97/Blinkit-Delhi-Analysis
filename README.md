@@ -1,3 +1,4 @@
+
 Blinkit Delhi NCR - Delivery and Sales Analysis
 
 Project Overview
@@ -35,6 +36,17 @@ Business Recommendations
 2. Keep full stock of Atta, Rice and Dal at night as demand is highest after 11 PM.
 3. Launch combo offers on Atta, Rice and Dal to further increase the Average Order Value.
 
+Visualizations
+
+Store-wise Average Delivery Time
+![Delivery Time](delivery.png)
+
+Category-wise Night Sales
+![Night Sales](sales.png)
+
+Average Order Value by Category
+![AOV](aov.png)
+
 How to Run This Project
 1. Download this repository
 2. Upload blinkit_delhi_orders.csv in Google Colab
@@ -42,5 +54,5 @@ How to Run This Project
 
 Author
 Rishav Kumar
-Data Analyst | Python | SQL | Power BI
+Aspiring Data Analyst | Python | SQL | Power BI
 GitHub: https://github.com/Rishav-97

@@ -38,14 +38,11 @@ Business Recommendations
 
 Visualizations
 
-Store-wise Average Delivery Time
-![Delivery Time](delivery.png)
+![Delivery Time](Delivery.png)
 
-Category-wise Night Sales
-![Night Sales](sales.png)
+![Night Sales](Sales.png)
 
-Average Order Value by Category
-![AOV](aov.png)
+![AOV](AOV.png)
 
 How to Run This Project
 1. Download this repository

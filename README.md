@@ -32,9 +32,18 @@ Between 11 PM to 2 AM, Atta, Rice and Dal is the top selling category. This cate
 Atta, Rice and Dal has the highest Average Order Value of Rs. 475. Instant Food has an AOV of only Rs. 95. This means Atta-Rice customers give 5x more revenue than Instant Food customers.
 
 Business Recommendations
-1. Increase delivery partners in Rohini Store to bring delivery time down from 17.5 min to 12 min.
-2. Keep full stock of Atta, Rice and Dal at night as demand is highest after 11 PM.
-3. Launch combo offers on Atta, Rice and Dal to further increase the Average Order Value.
+
+1. Strengthen Late-Night Operations (10 PM - 2 AM)
+Late-night is the highest sales window. Blinkit should increase delivery partners and dark store staff during this time to avoid delays and order cancellations.
+
+2. Prioritize High-Demand Categories
+Fruits & Vegetables and Dairy & Breakfast are the top-selling categories. Ensure higher stock availability, especially on weekends, to avoid stock-outs.
+
+3. Increase Average Order Value
+Launch late-night combos, bundle offers and minimum order incentives during peak hours to encourage customers to add more items per order.
+
+4. Focus on Retention in High-Demand Areas
+Areas with high order volume should get faster delivery slots and better service quality to improve customer retention and repeat orders.
 
 Visualizations
 

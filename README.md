@@ -2,6 +2,7 @@
 Blinkit Delhi NCR - Delivery and Sales Analysis
 
 Project Overview
+
 Analyzed 20,000 Blinkit orders across 6 Dark Stores in Delhi NCR using Python (Pandas, Matplotlib) to identify delivery delays and sales patterns.
 
 Problem Statement
